@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://stekoo.es" target="_blank" rel="noopener noreferrer">
-  <img alt="STEKOO — Dev · Webs, Web Apps & Custom Projects" src="./assets/hero-banner.png" width="100%">
+  <img alt="STEKOO — Dev · Webs, Web Apps & Custom Projects" src="./assets/hero-ui-3d.png" width="100%">
 </a>
 
 <br/><br/>
