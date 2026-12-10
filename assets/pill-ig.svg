@@ -1,0 +1,7 @@
+<svg width="144" height="36" viewBox="0 0 144 36" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Instagram @stekovisuals">
+  <rect x="0.5" y="0.5" width="143" height="35" rx="10" fill="#0d0d13" stroke="#252532" stroke-width="1"/>
+  <rect x="14" y="11" width="14" height="14" rx="4" stroke="#e4e4ec" stroke-width="1.5"/>
+  <circle cx="21" cy="18" r="3.2" stroke="#e4e4ec" stroke-width="1.5"/>
+  <circle cx="24.8" cy="14.2" r="0.9" fill="#e4e4ec"/>
+  <text x="38" y="22.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="500" letter-spacing="0.3" fill="#e4e4ec">Instagram</text>
+</svg>

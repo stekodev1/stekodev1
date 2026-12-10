@@ -1,0 +1,85 @@
+<svg width="1200" height="360" viewBox="0 0 1200 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="STEKOO — Ingeniería y diseño digital a medida">
+  <defs>
+    <linearGradient id="bgDark" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#08080b"/>
+      <stop offset="55%" stop-color="#0b0b10"/>
+      <stop offset="100%" stop-color="#0e101c"/>
+    </linearGradient>
+    <radialGradient id="cobaltGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1030 68) rotate(135) scale(460 320)">
+      <stop offset="0%" stop-color="#2b45e6" stop-opacity="0.26"/>
+      <stop offset="55%" stop-color="#2b45e6" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#2b45e6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cobaltGlowSoft" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(170 330) rotate(25) scale(360 180)">
+      <stop offset="0%" stop-color="#6880ff" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#6880ff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="gridDark" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.032" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="accentText" x1="0" y1="0" x2="320" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6880ff"/>
+      <stop offset="100%" stop-color="#3b5bff"/>
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect x="0.5" y="0.5" width="1199" height="359" rx="22"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base Obsidian Surface -->
+    <rect width="1200" height="360" fill="url(#bgDark)"/>
+    <rect width="1200" height="360" fill="url(#gridDark)"/>
+    <rect width="1200" height="360" fill="url(#cobaltGlow)"/>
+    <rect width="1200" height="360" fill="url(#cobaltGlowSoft)"/>
+
+    <!-- Subtle Architectural Accent Lines (Right Side) -->
+    <circle cx="1058" cy="172" r="138" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
+    <circle cx="1058" cy="172" r="94" stroke="#6880ff" stroke-opacity="0.12" stroke-width="1" stroke-dasharray="3 6"/>
+    <circle cx="1058" cy="172" r="46" stroke="#2b45e6" stroke-opacity="0.24" stroke-width="1"/>
+    <circle cx="1058" cy="172" r="5" fill="#2b45e6"/>
+    <circle cx="1058" cy="172" r="11" stroke="#6880ff" stroke-opacity="0.35" stroke-width="1"/>
+
+    <!-- Top Row: Brand Mark -->
+    <g transform="translate(56, 44)">
+      <rect width="38" height="38" rx="11" fill="#13131b" stroke="#282838" stroke-width="1.2"/>
+      <text x="16.5" y="25.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#ffffff" text-anchor="middle">s</text>
+      <circle cx="27.5" cy="25" r="3" fill="#2b45e6"/>
+
+      <text x="52" y="25" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="-0.4" fill="#f4f4f6">stekoo<tspan fill="#2b45e6">.</tspan></text>
+      <rect x="132" y="9" width="1" height="19" fill="#252532"/>
+      <text x="148" y="23" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="500" letter-spacing="1.4" fill="#878794">OPTICAL PRECISION STUDIO</text>
+    </g>
+
+    <!-- Top Row: Live Status Pill -->
+    <g transform="translate(888, 46)">
+      <rect width="256" height="34" rx="17" fill="#111118" stroke="#252532" stroke-width="1"/>
+      <circle cx="20" cy="17" r="4" fill="#10b981"/>
+      <circle cx="20" cy="17" r="7.5" fill="#10b981" fill-opacity="0.18"/>
+      <text x="36" y="21" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.9" fill="#d4d4dc">DISPONIBLE · STEKOO.ES</text>
+    </g>
+
+    <!-- Main Editorial Headline -->
+    <text x="56" y="158" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="-1.6" fill="#ffffff">Ingeniería y diseño digital</text>
+    <text x="56" y="212" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="-1.6" fill="url(#accentText)">a medida.</text>
+
+    <!-- Subtitle -->
+    <text x="56" y="256" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="400" fill="#a1a1b0">Webs, e-commerce, PWAs, paneles a medida, widgets de stream, herramientas IRL y bots de Discord.</text>
+
+    <!-- Bottom Hairline Divider & Telemetry Strip -->
+    <line x1="56" y1="292" x2="1144" y2="292" stroke="#252532" stroke-width="1"/>
+
+    <g transform="translate(56, 324)">
+      <text x="0" y="0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.1" fill="#e4e4ec">+30 PROYECTOS</text>
+      <text x="128" y="0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#494958">·</text>
+      <text x="148" y="0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="500" letter-spacing="1.1" fill="#8e8e9e">SIN PLANTILLAS</text>
+      <text x="278" y="0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#494958">·</text>
+      <text x="298" y="0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="500" letter-spacing="1.1" fill="#8e8e9e">CÓDIGO 100% PROPIO</text>
+
+      <text x="1088" y="0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="500" letter-spacing="0.8" fill="#6880ff" text-anchor="end">Si lo imaginas, lo construyo →</text>
+    </g>
+  </g>
+
+  <!-- Crisp Outer Border -->
+  <rect x="0.5" y="0.5" width="1199" height="359" rx="22" stroke="#252532" stroke-width="1"/>
+</svg>
