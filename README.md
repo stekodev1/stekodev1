@@ -4,7 +4,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
-    <img alt="STEKOO — Ingeniería y diseño digital a medida" src="./assets/hero-dark.svg" width="100%">
+    <img alt="STEKOO — Dev · Webs, Web Apps & Proyectos a medida" src="./assets/hero-dark.svg" width="100%">
   </picture>
 </a>
 
