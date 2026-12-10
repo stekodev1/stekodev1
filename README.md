@@ -1,11 +1,7 @@
 <div align="center">
 
 <a href="https://stekoo.es" target="_blank" rel="noopener noreferrer">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
-    <img alt="STEKOO — Dev · Webs, Web Apps & Proyectos a medida" src="./assets/hero-dark.svg" width="100%">
-  </picture>
+  <img alt="STEKOO — Dev · Webs, Web Apps & Custom Projects" src="./assets/hero-banner.png" width="100%">
 </a>
 
 <br/><br/>
